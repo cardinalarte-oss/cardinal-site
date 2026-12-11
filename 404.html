@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>Cardinal</title>
+<script>
+// GitHub Pages: um endereço sem # (ex. /cardinal-site/conta) passa para a rota certa.
+var base = "/cardinal-site/";
+var rest = location.pathname.indexOf(base) === 0 ? location.pathname.slice(base.length) : "";
+location.replace(base + location.search + "#/" + rest.replace(/\/$/, ""));
+</script>
